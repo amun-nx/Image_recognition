@@ -1,0 +1,6 @@
+path: custom_dataset
+train: images/train
+val: images/val
+
+nc: 19  # nombre de classes
+names: [dog,person,cat,tv,car,meatballs,marinara sauce,tomato soup,chicken noodle soup,french onion soup,chicken breast,ribs,pulled pork,hamburger,cavity,trash_bin,elastic_box,paper_clip,rubber]
